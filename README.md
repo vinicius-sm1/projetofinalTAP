@@ -53,5 +53,10 @@ User Name:sa\
 Deixar o campo password em branco
 ~~~
 
+# Diagrama de relacionamentos
+
+<img width="594" height="730" alt="Conceitual_1" src="https://github.com/user-attachments/assets/3501c861-d45b-4a62-9cc3-3775655e617b" />
+
+
  # Exemplo de requisições
  Disponíveis no arquivo [requisicoes.md](requisicoes.md).
