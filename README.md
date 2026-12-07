@@ -54,4 +54,4 @@ Deixar o campo password em branco
 ~~~
 
  # Exemplo de requisições
- Disponíveis no arquivo [requisicoes.md] (requisicoes.md).
+ Disponíveis no arquivo [requisicoes.md](requisicoes.md).
