@@ -53,5 +53,5 @@ User Name:sa\
 Deixar o campo password em branco
 ~~~
 
- # Requisições
- Disponíveis no arquivo [requisicoes.md] (requisicoes.md)
+ # Exemplo de requisições
+ Disponíveis no arquivo [requisicoes.md] (requisicoes.md).
